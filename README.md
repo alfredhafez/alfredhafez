@@ -7,6 +7,7 @@
 **Tech Enthusiast & Founder**  
 *Turning ideas into reality through code* 💻✨
 
+
 <div align="center">
   <a href="https://uptix.digital"><img src="https://img.shields.io/badge/Uptix%20Digital-007bff?style=for-the-badge&logo=web" alt="Uptix Digital"/></a>
   <a href="https://facebook.com"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook" alt="Facebook"/></a>
