@@ -14,16 +14,16 @@
       text-anchor: middle;
     }
     .background {
-      fill: url(#grad);
+      fill: url(#gradient);
     }
   </style>
   <defs>
-    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" style="stop-color:#007bff;stop-opacity:1" />
       <stop offset="100%" style="stop-color:#00c4ff;stop-opacity:1" />
     </linearGradient>
   </defs>
   <rect width="800" height="120" rx="10" class="background"/>
   <text x="400" y="60" class="header">Alfred Hafez</text>
-  <text x="400" y="90" class="subtitle">Tech Enthusiast & Founder</text>
+  <text x="400" y="90" class="subtitle">Tech Enthusiast and Founder</text>
 </svg>
